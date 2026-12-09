@@ -3,6 +3,7 @@
 SQL analysis of retail sales data to find which regions and products drive profit, and how discounts affect it.
 
 **Tools:** PostgreSQL (Supabase), SQL
+
 **Dataset:** Superstore Sales dataset (Kaggle), 9,994 rows
 
 ## Business Questions
